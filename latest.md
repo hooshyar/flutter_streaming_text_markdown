@@ -1,12 +1,12 @@
 # Package metrics
 
-Collected 2026-11-30T20:27:37+00:00 from pub.dev. Week ending 2026-11-28.
+Collected 2026-12-07T20:57:09+00:00 from pub.dev. Week ending 2026-12-05.
 
 | Package | Latest | Points | Likes | Downloads (week) | vs prev | Latest two minors (week) | vs prev | On older versions | 30-day |
 |---|---|---|---|---|---|---|---|---|---|
-| flutter_streaming_text_markdown | 1.11.2 | 150/160 | 54 | 2839 | -43% | 1375 | +112% | 52% | 12275 |
-| flutter_gen_ai_chat_ui | 2.22.0 | 140/160 | 103 | 927 | +57% | 209 | +30% | 78% | 3269 |
-| flutter_dot_loader | 1.1.0 | 140/160 | 23 | 39 | +22% | 23 | +28% | 41% | 225 |
+| flutter_streaming_text_markdown | 1.11.2 | 150/160 | 54 | 5680 | +100% | 1853 | +35% | 67% | 16573 |
+| flutter_gen_ai_chat_ui | 2.22.0 | 140/160 | 103 | 1415 | +53% | 247 | +18% | 82% | 3847 |
+| flutter_dot_loader | 1.1.0 | 140/160 | 23 | 108 | +177% | 42 | +83% | 61% | 185 |
 
 ## Flags
 
